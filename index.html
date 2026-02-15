@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muaad | Graphic Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+body{
+    background:#0f0f0f;
+    color:#ffffff;
+}
+
+/* ===== INTRO ===== */
+.intro{
+    position:fixed;
+    z-index:9999;
+    width:100%;
+    height:100vh;
+    background:#0f0f0f;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:1s;
+}
+
+.intro-content{
+    text-align:center;
+}
+
+/* HI Big White */
+.hi-text{
+    font-size:60px;
+    font-weight:700;
+    color:#ffffff;
+    letter-spacing:5px;
+    opacity:0;
+    transform:translateY(-30px);
+    animation:fadeTop 1s forwards;
+}
+
+/* Name */
+.main-intro{
+    font-size:34px;
+    margin-top:10px;
+    color:#ffffff;
+    opacity:0;
+    transform:translateY(20px);
+    animation:fadeBottom 1s forwards;
+    animation-delay:0.6s;
+}
+
+/* Creative Graphic Designer Different Color */
+.sub-intro{
+    font-size:18px;
+    margin-top:10px;
+    color:#00ffd5;
+    font-weight:500;
+    opacity:0;
+    transform:translateY(20px);
+    animation:fadeBottom 1s forwards;
+    animation-delay:1.2s;
+}
+
+@keyframes fadeTop{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeBottom{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* ===== HEADER ===== */
+header{
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:absolute;
+    width:100%;
+    z-index:10;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+nav a:hover{
+    color:#00ffd5;
+}
+
+/* ===== HERO ===== */
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url('images/hero.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.hero h2{
+    font-size:50px;
+    animation:fadeDown 1s ease forwards;
+}
+.hero p{
+    margin:20px 0;
+    color:#ccc;
+    animation:fadeUp 1.5s ease forwards;
+}
+.btn{
+    padding:12px 30px;
+    background:#00ffd5;
+    color:#000;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.4s;
+}
+.btn:hover{
+    background:white;
+    transform:scale(1.1);
+}
+
+/* ===== SECTIONS ===== */
+section{
+    padding:80px 10%;
+    opacity:0;
+    transform:translateY(50px);
+    transition:1s;
+}
+section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+.section-title{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:40px;
+}
+.services, .portfolio{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.4s;
+}
+.card:hover{
+    transform:translateY(-15px) scale(1.05);
+    background:#222;
+}
+.card img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+.card p{
+    margin-top:10px;
+    font-size:14px;
+    color:#ccc;
+}
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    color:#888;
+}
+
+/* Keyframes */
+@keyframes fadeDown{
+    from{opacity:0; transform:translateY(-50px);}
+    to{opacity:1; transform:translateY(0);}
+}
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(50px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div class="intro">
+    <div class="intro-content">
+        <h2 class="hi-text">HI</h2>
+        <h1 class="main-intro">I AM MUHAMMED MUAAD</h1>
+        <p class="sub-intro">Creative Graphic Designer</p>
+    </div>
+</div><header>
+    <h1>PORTFOLIO</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Creative Graphic Designer</h2>
+    <p>I create modern and impactful designs that help brands grow.</p>
+    <a href="#portfolio" class="btn">View My Work</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        My name is Muhammed Muaad. I am a passionate graphic designer focused on creating clean,
+        professional and eye-catching visuals.
+    </p>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Services</h2>
+    <div class="services">
+        <div class="card">Logo Design</div>
+        <div class="card">Social Media Posters</div>
+        <div class="card">Brand Identity</div>
+        <div class="card">YouTube Thumbnails</div>
+    </div>
+</section>
+
+<section id="portfolio">
+    <h2 class="section-title">My Work</h2>
+    <div class="portfolio">
+        <div class="card">
+            <img src="images/FLORA LOGO copy.jpg" alt="Logo Design">
+            <p>Modern Logo Design</p>
+        </div>
+        <div class="card">
+            <img src="images/airpod copy.jpg" alt="Instagram Poster">
+            <p>Instagram Poster Design</p>
+        </div>
+        <div class="card">
+            <img src="images/work3.jpg" alt="Brand Identity">
+            <p>Brand Identity Project</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p style="text-align:center;">
+        Email: makdesigner865@gmail.com <br>
+        Instagram: @teeyy_com
+    </p>
+</section>
+
+<footer>
+    © 2026 Muaad | All Rights Reserved
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+    sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if(sectionTop < window.innerHeight - 100){
+            section.classList.add("show");
+        }
+    });
+});
+
+/* Intro Animation */
+let intro = document.querySelector('.intro');
+
+window.addEventListener('load', () => {
+    setTimeout(() => {
+        intro.style.top = "-100vh";
+    }, 3000);
+});</script>
+
+</body>
+</html>
